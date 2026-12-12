@@ -1,4 +1,13 @@
-サポートドキュメントです
+**サポートドキュメントです**
+
+## アップデート方法
+
+Claude Code で、以下の指示を実行してください。
+
+```
+テンプレート（https://github.com/toiee-kameda/claude1page-sys）の main を、このリポジトリの外の一時フォルダに取得し、その中の UPDATE.md の手順に従って、このリポジトリを更新してください
+```
+
 
 ## Unsplash API キーの設定方法
 
